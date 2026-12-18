@@ -6,7 +6,7 @@ Call.Prefix is a small offline app for Quansheng radios. Enter a callsign prefix
 
 ## Install
 
-1. Download **[Call.Prefix.app](https://github.com/superogira/call-prefix/releases/latest/download/Call.Prefix.app)** from [GitHub Releases](https://github.com/superogira/call-prefix/releases). The release also includes a source ZIP and SHA-256 checksums.
+1. Download **[Call.Prefix-install.zip](https://github.com/superogira/call-prefix/releases/latest/download/Call.Prefix-install.zip)** from [GitHub Releases](https://github.com/superogira/call-prefix/releases) and extract `Call.Prefix.app`. The release also includes a source ZIP and SHA-256 checksums.
 2. With the radio running Fusion in normal mode, connect it to [UV Studio](https://armel.github.io/uvstudio/) in a desktop browser that supports Web Serial, such as Chrome or Edge.
 3. Choose **Apps → Community → Install a .app**, select `Call.Prefix.app`, and install it in a free slot. If Fusion and its matching firmware assets are already installed, there is no need to reflash.
 4. On the radio, press **F**, then **7**. Select **Call.Prefix**, then press **MENU**. The app screen is titled **CALLSIGN PREFIX**.
