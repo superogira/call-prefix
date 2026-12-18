@@ -1,0 +1,346 @@
+Original Quansheng call-sign database audit vs ITU Appendix 42
+===============================================================
+Original: 01-callsign_locator.c; SHA-256 3cc06465d6ca89ea671d8a077627066acd22163994da3870ee8dae1309c27633
+Reference: Radio Regulations, 2024 edition, Vol. 2, Appendix 42; see SOURCES.txt.
+Original: 294 rows; reference: 308 rows and 24,648 assigned three-character keys.
+Missing in original: 1,377 keys across 17 official intervals (section 2).
+Original keys with no ITU assignment: 728 (section 3).
+Original overlapping keys: 13 (3DA–3DM; first match was Eswatini).
+
+Method: Compare each inclusive interval over 0–9/A–Z in the first two positions
+and A–Z in the third (all official endpoints end in a letter). Changes to
+ownership are separate from display labels. Legacy character-picker inputs
+were limited to two characters, and original lookup returned its first match;
+this explains cases where underlying three-character data gaps (e.g. JZA–JZY)
+could be masked, and where the UI could not distinguish shared two-symbol
+allocations (3D and SS). The reference is not a DXCC/entity or QTH directory.
+
+1. Every original row, in original order (tab-separated)
+The ITU column shows each matched full official interval followed by the
+intersection details if different; a missing intersection is unassigned.
+
+C line	Original interval	Original label	Finding	ITU full interval and official label	Note
+18	AAA–ALZ	USA	Keep	AAA–ALZ United States of America
+19	AMA–AOZ	Spain	Keep	AMA–AOZ Spain
+20	APA–ASZ	Pakistan	Keep	APA–ASZ Pakistan (Islamic Republic of)
+21	ATA–AWZ	India	Keep	ATA–AWZ India (Republic of)
+22	AXA–AXZ	Australia	Keep	AXA–AXZ Australia
+23	AYA–AZZ	Argentina	Keep	AYA–AZZ Argentine Republic
+24	A2A–A2Z	Botswana	Keep	A2A–A2Z Botswana (Republic of)
+25	A3A–A3Z	Tonga	Keep	A3A–A3Z Tonga (Kingdom of)
+26	A4A–A4Z	Oman	Keep	A4A–A4Z Oman (Sultanate of)
+27	A5A–A5Z	Bhutan	Keep	A5A–A5Z Bhutan (Kingdom of)
+28	A6A–A6Z	UAE	Display label	A6A–A6Z United Arab Emirates	LCD: United Arab Emirates
+29	A7A–A7Z	Qatar	Keep	A7A–A7Z Qatar (State of)
+30	A9A–A9Z	Bahrain	Keep	A9A–A9Z Bahrain (Kingdom of)
+34	BAA–BUZ	China	Consolidated	BAA–BZZ China (People’s Republic of) [here: BAA–BUZ]	Same administration; part of one ITU BAA–BZZ row.
+37	BVA–BVZ	Taiwan	Correct assignee	BAA–BZZ China (People’s Republic of) [here: BVA–BVZ]	Appendix 42 has no separate Taiwan allocation here; BAA–BZZ is China. Not a ham entity lookup.
+40	BWA–BZZ	China	Consolidated	BAA–BZZ China (People’s Republic of) [here: BWA–BZZ]	Same administration; part of one ITU BAA–BZZ row.
+46	CAA–CEZ	Chile	Keep	CAA–CEZ Chile
+47	CFA–CKZ	Canada	Keep	CFA–CKZ Canada
+48	CLA–CMZ	Cuba	Keep	CLA–CMZ Cuba
+49	CNA–CNZ	Morocco	Keep	CNA–CNZ Morocco (Kingdom of)
+50	COA–COZ	Cuba	Keep	COA–COZ Cuba
+51	CPA–CPZ	Bolivia	Keep	CPA–CPZ Bolivia (Plurinational State of)
+52	CQA–CUZ	Portugal	Keep	CQA–CUZ Portugal
+53	CVA–CXZ	Uruguay	Keep	CVA–CXZ Uruguay (Eastern Republic of)
+54	CYA–CZZ	Canada	Keep	CYA–CZZ Canada
+55	C2A–C2Z	Nauru	Keep	C2A–C2Z Nauru (Republic of)
+56	C3A–C3Z	Andorra	Keep	C3A–C3Z Andorra (Principality of)
+57	C5A–C5Z	Gambia	Keep	C5A–C5Z Gambia (Republic of the)
+58	C6A–C6Z	Bahamas	Keep	C6A–C6Z Bahamas (Commonwealth of the)
+59	C8A–C9Z	Mozambique	Keep	C8A–C9Z Mozambique (Republic of)
+62	DAA–DRZ	Germany	Keep	DAA–DRZ Germany (Federal Republic of)
+63	DSA–DTZ	South Korea	Keep	DSA–DTZ Korea (Republic of)
+64	DUA–DZZ	Philippines	Keep	DUA–DZZ Philippines (Republic of the)
+65	D2A–D3Z	Angola	Keep	D2A–D3Z Angola (Republic of)
+66	D4A–D4Z	Cape Verde	Display label	D4A–D4Z Cabo Verde (Republic of)	LCD: Cabo Verde
+67	D6A–D6Z	Comoros	Keep	D6A–D6Z Comoros (Union of the)
+70	EAA–EHZ	Spain	Keep	EAA–EHZ Spain
+71	EIA–EJZ	Ireland	Keep	EIA–EJZ Ireland
+72	EKA–EKZ	Armenia	Keep	EKA–EKZ Armenia (Republic of)
+73	ELA–ELZ	Liberia	Keep	ELA–ELZ Liberia (Republic of)
+74	EMA–EOZ	Iran	Correct assignee	EMA–EOZ Ukraine	EMA–EOZ is Ukraine; the adjacent EPA–EQZ row remains Iran.
+75	EPA–EQZ	Iran	Keep	EPA–EQZ Iran (Islamic Republic of)
+76	ERA–ERZ	Moldova	Keep	ERA–ERZ Moldova (Republic of)
+77	ESA–ESZ	Estonia	Keep	ESA–ESZ Estonia (Republic of)
+78	ETA–ETZ	Ethiopia	Keep	ETA–ETZ Ethiopia (Federal Democratic Republic of)
+79	EUA–EWZ	Belarus	Keep	EUA–EWZ Belarus (Republic of)
+80	EXA–EXZ	Kyrgyzstan	Display label	EXA–EXZ Kyrgyz Republic	LCD: Kyrgyz Republic
+81	EYA–EYZ	Tajikistan	Keep	EYA–EYZ Tajikistan (Republic of)
+82	EZA–EZZ	Turkmenistan	Keep	EZA–EZZ Turkmenistan
+83	E2A–E2Z	Thailand	Keep	E2A–E2Z Thailand
+84	E3A–E3Z	Eritrea	Keep	E3A–E3Z Eritrea
+85	E4A–E4Z	Palestine	Keep	E4A–E4Z Palestinian Authority
+86	E5A–E5Z	Cook Is.	Display label	E5A–E5Z New Zealand – Cook Islands	LCD: Cook Islands
+87	E7A–E7Z	Bosnia	Display label	E7A–E7Z Bosnia and Herzegovina	LCD: Bosnia and / Herzegovina
+90	FAA–FZZ	France	Keep	FAA–FZZ France
+93	GAA–GZZ	UK	Display label	GAA–GZZ United Kingdom of Great Britain and Northern Ireland	LCD: United Kingdom
+96	HAA–HAZ	Hungary	Keep	HAA–HAZ Hungary
+97	HBA–HBZ	Switzerland	Keep	HBA–HBZ Switzerland (Confederation of)
+98	HCA–HDZ	Ecuador	Keep	HCA–HDZ Ecuador
+99	HEA–HEZ	Switzerland	Keep	HEA–HEZ Switzerland (Confederation of)
+100	HFA–HFZ	Poland	Keep	HFA–HFZ Poland (Republic of)
+101	HGA–HGZ	Hungary	Keep	HGA–HGZ Hungary
+102	HHA–HHZ	Haiti	Keep	HHA–HHZ Haiti (Republic of)
+103	HIA–HIZ	Dominican Rep	Display label	HIA–HIZ Dominican Republic	LCD: Dominican Republic
+104	HJA–HKZ	Colombia	Keep	HJA–HKZ Colombia (Republic of)
+105	HLA–HLZ	South Korea	Keep	HLA–HLZ Korea (Republic of)
+106	HMA–HMZ	North Korea	Keep	HMA–HMZ Democratic People’s Republic of Korea
+107	HNA–HNZ	Iraq	Keep	HNA–HNZ Iraq (Republic of)
+108	HOA–HPZ	Panama	Keep	HOA–HPZ Panama (Republic of)
+109	HQA–HRZ	Honduras	Keep	HQA–HRZ Honduras (Republic of)
+110	HSA–HSZ	Thailand	Keep	HSA–HSZ Thailand
+111	HTA–HTZ	Nicaragua	Keep	HTA–HTZ Nicaragua
+112	HUA–HUZ	El Salvador	Keep	HUA–HUZ El Salvador (Republic of)
+113	HVA–HVZ	Vatican	Display label	HVA–HVZ Vatican City State	LCD: Vatican City State
+114	HWA–HYZ	France	Keep	HWA–HYZ France
+115	HZA–HZZ	Saudi Arabia	Keep	HZA–HZZ Saudi Arabia (Kingdom of)
+118	IAA–IZZ	Italy	Keep	IAA–IZZ Italy
+121	JAA–JSZ	Japan	Keep	JAA–JSZ Japan
+122	JTA–JVZ	Mongolia	Keep	JTA–JVZ Mongolia
+123	JWA–JXZ	Norway	Keep	JWA–JXZ Norway
+124	JYA–JYZ	Jordan	Keep	JYA–JYZ Jordan (Hashemite Kingdom of)
+125	JZZ–JZZ	Indonesia	Range extended	JZA–JZZ Indonesia (Republic of) [here: JZZ]	JZA–JZY were not present in the three-character data; legacy JZ input did happen to match JZZ.
+126	J2A–J2Z	Djibouti	Keep	J2A–J2Z Djibouti (Republic of)
+127	J3A–J3Z	Grenada	Keep	J3A–J3Z Grenada
+128	J4A–J4Z	Greece	Keep	J4A–J4Z Greece
+129	J5A–J5Z	Guinea-Bissau	Keep	J5A–J5Z Guinea-Bissau (Republic of)
+130	J6A–J6Z	St Lucia	Display label	J6A–J6Z Saint Lucia	LCD: Saint Lucia
+131	J7A–J7Z	Dominica	Keep	J7A–J7Z Dominica (Commonwealth of)
+132	J8A–J8Z	St Vincent	Display label	J8A–J8Z Saint Vincent and the Grenadines	LCD: St Vincent and the / Grenadines
+135	KAA–KZZ	USA	Keep	KAA–KZZ United States of America
+138	LAA–LNZ	Norway	Keep	LAA–LNZ Norway
+139	LOA–LWZ	Argentina	Keep	LOA–LWZ Argentine Republic
+140	LXA–LXZ	Luxembourg	Keep	LXA–LXZ Luxembourg
+141	LYA–LYZ	Lithuania	Keep	LYA–LYZ Lithuania (Republic of)
+142	LZA–LZZ	Bulgaria	Keep	LZA–LZZ Bulgaria (Republic of)
+143	L2A–L9Z	Argentina	Keep	L2A–L9Z Argentine Republic
+146	MAA–MZZ	UK	Display label	MAA–MZZ United Kingdom of Great Britain and Northern Ireland	LCD: United Kingdom
+149	NAA–NZZ	USA	Keep	NAA–NZZ United States of America
+152	OAA–OCZ	Peru	Keep	OAA–OCZ Peru
+153	ODA–ODZ	Lebanon	Keep	ODA–ODZ Lebanon
+154	OEA–OEZ	Austria	Keep	OEA–OEZ Austria
+155	OFA–OJZ	Finland	Keep	OFA–OJZ Finland
+156	OKA–OLZ	Czech Rep	Display label	OKA–OLZ Czech Republic	LCD: Czech Republic
+157	OMA–OMZ	Slovakia	Display label	OMA–OMZ Slovak Republic	LCD: Slovak Republic
+158	ONA–OTZ	Belgium	Keep	ONA–OTZ Belgium
+159	OUA–OZZ	Denmark	Keep	OUA–OZZ Denmark
+162	PAA–PIZ	Netherlands	Keep	PAA–PIZ Netherlands (Kingdom of the)
+163	PJA–PJZ	Netherlands Ant	Updated label	PJA–PJZ Netherlands (Kingdom of the) – Curaçao, Sint Maarten (Dutch part), and the Netherlands Caribbean	Printed ITU row collectively names the Dutch Caribbean; GLAD lists the same interval three times without a territory-specific split.
+164	PKA–POZ	Indonesia	Keep	PKA–POZ Indonesia (Republic of)
+165	PPA–PYZ	Brazil	Keep	PPA–PYZ Brazil (Federative Republic of)
+166	PZA–PZZ	Suriname	Keep	PZA–PZZ Suriname (Republic of)
+167	P2A–P2Z	Papua N.Guinea	Display label	P2A–P2Z Papua New Guinea	LCD: Papua New Guinea
+168	P3A–P3Z	Cyprus	Keep	P3A–P3Z Cyprus (Republic of)
+169	P4A–P4Z	Aruba	Keep	P4A–P4Z Netherlands (Kingdom of the) – Aruba
+170	P5A–P9Z	North Korea	Keep	P5A–P9Z Democratic People’s Republic of Korea
+173	RAA–RZZ	Russia	Display label	RAA–RZZ Russian Federation	LCD: Russian Federation
+176	SAA–SMZ	Sweden	Keep	SAA–SMZ Sweden
+177	SNA–SRZ	Poland	Keep	SNA–SRZ Poland (Republic of)
+178	SSA–SSZ	Egypt	Split and reassigned	SSA–SSM Egypt (Arab Republic of); SSN–STZ Sudan (Republic of the) [here: SSN–SSZ]	SSA–SSM remains Egypt; SSN–SSZ belongs to Sudan.
+179	STA–STZ	Sudan	Range extended	SSN–STZ Sudan (Republic of the) [here: STA–STZ]	ITU Sudan range begins at SSN; the legacy ST range keeps its administration.
+180	SUA–SUZ	Egypt	Keep	SUA–SUZ Egypt (Arab Republic of)
+181	SVA–SZZ	Greece	Keep	SVA–SZZ Greece
+182	S2A–S3Z	Bangladesh	Keep	S2A–S3Z Bangladesh (People’s Republic of)
+183	S5A–S5Z	Slovenia	Keep	S5A–S5Z Slovenia (Republic of)
+184	S6A–S6Z	Singapore	Keep	S6A–S6Z Singapore (Republic of)
+185	S7A–S7Z	Seychelles	Keep	S7A–S7Z Seychelles (Republic of)
+186	S8A–S8Z	South Africa	Keep	S8A–S8Z South Africa (Republic of)
+187	S9A–S9Z	Sao Tome	Display label	S9A–S9Z Sao Tome and Principe (Democratic Republic of)	LCD: Sao Tome and / Principe
+190	TAA–TCZ	Turkey	Display label	TAA–TCZ Republic of Türkiye	LCD: Turkiye
+191	TDA–TDZ	Guatemala	Keep	TDA–TDZ Guatemala (Republic of)
+192	TEA–TEZ	Costa Rica	Keep	TEA–TEZ Costa Rica
+193	TFA–TFZ	Iceland	Keep	TFA–TFZ Iceland
+194	TGA–TGZ	Guatemala	Keep	TGA–TGZ Guatemala (Republic of)
+195	THA–THZ	France	Keep	THA–THZ France
+196	TIA–TIZ	Costa Rica	Keep	TIA–TIZ Costa Rica
+197	TJA–TJZ	Cameroon	Keep	TJA–TJZ Cameroon (Republic of)
+198	TKA–TKZ	Corsica (Fr)	Administration label	TKA–TKZ France	Appendix 42 assigns the series to France; no separate Corsica allocation.
+199	TLA–TLZ	Central Africa	Display label	TLA–TLZ Central African Republic	LCD: Central African / Republic
+200	TMA–TMZ	France	Keep	TMA–TMZ France
+201	TNA–TNZ	Congo	Display label	TNA–TNZ Congo (Republic of the)	LCD: Republic of Congo
+202	TOA–TQZ	France	Keep	TOA–TQZ France
+203	TRA–TRZ	Gabon	Keep	TRA–TRZ Gabonese Republic
+204	TSA–TSZ	Tunisia	Keep	TSA–TSZ Tunisia
+205	TTA–TTZ	Chad	Keep	TTA–TTZ Chad (Republic of)
+206	TUA–TUZ	Ivory Coast	Display label	TUA–TUZ Côte d'Ivoire (Republic of)	LCD: Cote d'Ivoire
+207	TVA–TXZ	France	Keep	TVA–TXZ France
+208	TYA–TYZ	Benin	Keep	TYA–TYZ Benin (Republic of)
+209	TZA–TZZ	Mali	Keep	TZA–TZZ Mali (Republic of)
+210	T2A–T2Z	Tuvalu	Keep	T2A–T2Z Tuvalu
+211	T3A–T3Z	Kiribati	Keep	T3A–T3Z Kiribati (Republic of)
+212	T5A–T5Z	Somalia	Keep	T5A–T5Z Somalia (Federal Republic of)
+213	T7A–T7Z	San Marino	Keep	T7A–T7Z San Marino (Republic of)
+214	T8A–T8Z	Palau	Keep	T8A–T8Z Palau (Republic of)
+217	UAA–UIZ	Russia	Display label	UAA–UIZ Russian Federation	LCD: Russian Federation
+218	UJA–UMZ	Uzbekistan	Keep	UJA–UMZ Uzbekistan (Republic of)
+219	UNA–UQZ	Kazakhstan	Keep	UNA–UQZ Kazakhstan (Republic of)
+220	URA–UZZ	Ukraine	Keep	URA–UZZ Ukraine
+223	VAA–VGZ	Canada	Keep	VAA–VGZ Canada
+224	VHA–VNZ	Australia	Keep	VHA–VNZ Australia
+225	VOA–VOZ	Canada	Keep	VOA–VOZ Canada
+226	VPA–VQZ	UK (Islands)	Display label	VPA–VQZ United Kingdom of Great Britain and Northern Ireland	LCD: United Kingdom
+227	VRA–VRZ	Hong Kong	Display label	VRA–VRZ China (People’s Republic of) – Hong Kong	LCD: Hong Kong (China)
+228	VSA–VSZ	India	Correct assignee	VSA–VSZ United Kingdom of Great Britain and Northern Ireland	VSA–VSZ is United Kingdom; adjacent VTA–VWZ remains India.
+229	VTA–VWZ	India	Keep	VTA–VWZ India (Republic of)
+230	VXA–VYZ	Canada	Keep	VXA–VYZ Canada
+231	VZA–VZZ	Australia	Keep	VZA–VZZ Australia
+232	V2A–V2Z	Antigua	Display label	V2A–V2Z Antigua and Barbuda	LCD: Antigua and Barbuda
+233	V3A–V3Z	Belize	Keep	V3A–V3Z Belize
+234	V4A–V4Z	St Kitts	Display label	V4A–V4Z Saint Kitts and Nevis (Federation of)	LCD: St Kitts and Nevis
+235	V5A–V5Z	Namibia	Keep	V5A–V5Z Namibia (Republic of)
+236	V6A–V6Z	Micronesia	Keep	V6A–V6Z Micronesia (Federated States of)
+237	V7A–V7Z	Marshall Is.	Display label	V7A–V7Z Marshall Islands (Republic of the)	LCD: Marshall Islands
+238	V8A–V8Z	Brunei	Display label	V8A–V8Z Brunei Darussalam	LCD: Brunei Darussalam
+241	WAA–WZZ	USA	Keep	WAA–WZZ United States of America
+244	XAA–XIZ	Mexico	Keep	XAA–XIZ Mexico
+245	XJA–XOZ	Canada	Keep	XJA–XOZ Canada
+246	XPA–XPZ	Denmark	Keep	XPA–XPZ Denmark
+247	XQA–XRZ	Chile	Keep	XQA–XRZ Chile
+248	XSA–XSZ	China	Keep	XSA–XSZ China (People’s Republic of)
+249	XTA–XTZ	Burkina Faso	Keep	XTA–XTZ Burkina Faso
+250	XUA–XUZ	Cambodia	Keep	XUA–XUZ Cambodia (Kingdom of)
+251	XVA–XVZ	Vietnam	Display label	XVA–XVZ Viet Nam (Socialist Republic of)	LCD: Viet Nam
+252	XWA–XWZ	Laos	Keep	XWA–XWZ Lao People’s Democratic Republic
+253	XXA–XXZ	Macau	Display label	XXA–XXZ China (People’s Republic of) – Macao	LCD: Macao (China)
+254	XYA–XZZ	Myanmar	Keep	XYA–XZZ Myanmar (Union of)
+257	YAA–YAZ	Afghanistan	Keep	YAA–YAZ Afghanistan
+258	YBA–YHZ	Indonesia	Keep	YBA–YHZ Indonesia (Republic of)
+259	YIA–YIZ	Iraq	Keep	YIA–YIZ Iraq (Republic of)
+260	YJA–YJZ	Vanuatu	Keep	YJA–YJZ Vanuatu (Republic of)
+261	YKA–YKZ	Syria	Keep	YKA–YKZ Syrian Arab Republic
+262	YLA–YLZ	Latvia	Keep	YLA–YLZ Latvia (Republic of)
+263	YMA–YMZ	Turkey	Display label	YMA–YMZ Republic of Türkiye	LCD: Turkiye
+264	YNA–YNZ	Nicaragua	Keep	YNA–YNZ Nicaragua
+265	YOA–YRZ	Romania	Keep	YOA–YRZ Romania
+266	YSA–YSZ	El Salvador	Keep	YSA–YSZ El Salvador (Republic of)
+267	YTA–YUZ	Serbia	Keep	YTA–YUZ Serbia (Republic of)
+268	YVA–YYZ	Venezuela	Keep	YVA–YYZ Venezuela (Bolivarian Republic of)
+269	YZA–YZZ	Serbia	Remove	YZA–YZZ unassigned	No Appendix 42 assignment; YTA–YUZ remains Serbia.
+272	ZAA–ZAZ	Albania	Keep	ZAA–ZAZ Albania (Republic of)
+273	ZBA–ZJZ	UK (Overseas)	Display label	ZBA–ZJZ United Kingdom of Great Britain and Northern Ireland	LCD: United Kingdom
+274	ZKA–ZMZ	New Zealand	Keep	ZKA–ZMZ New Zealand
+275	ZNA–ZOZ	UK	Display label	ZNA–ZOZ United Kingdom of Great Britain and Northern Ireland	LCD: United Kingdom
+276	ZPA–ZPZ	Paraguay	Keep	ZPA–ZPZ Paraguay (Republic of)
+277	ZQA–ZQZ	UK	Display label	ZQA–ZQZ United Kingdom of Great Britain and Northern Ireland	LCD: United Kingdom
+278	ZRA–ZUZ	South Africa	Keep	ZRA–ZUZ South Africa (Republic of)
+279	ZVA–ZZZ	Brazil	Keep	ZVA–ZZZ Brazil (Federative Republic of)
+280	Z2A–Z2Z	Zimbabwe	Keep	Z2A–Z2Z Zimbabwe (Republic of)
+281	Z3A–Z3Z	Macedonia	Display label	Z3A–Z3Z North Macedonia (Republic of)	LCD: North Macedonia
+282	Z8A–Z8Z	South Sudan	Keep	Z8A–Z8Z South Sudan (Republic of)
+285	1AA–1ZZ	Sov. Mil. Order	Remove	1AA–1ZZ unassigned	No Appendix 42 assignment; no non-ITU prefix added.
+286	3AA–3AZ	Monaco	Keep	3AA–3AZ Monaco (Principality of)
+287	3BA–3BZ	Mauritius	Keep	3BA–3BZ Mauritius (Republic of)
+288	3CA–3CZ	Eq. Guinea	Display label	3CA–3CZ Equatorial Guinea (Republic of)	LCD: Equatorial Guinea
+289	3DA–3DM	Eswatini	Keep (overlap resolved)	3DA–3DM Eswatini (Kingdom of)	Correct legacy row; its covered keys took priority over the next Fiji row.
+290	3DA–3DZ	Fiji	Split and fix start	3DA–3DM Eswatini (Kingdom of); 3DN–3DZ Fiji (Republic of)	Legacy first-match order already shadowed 3DA–3DM; ITU Fiji starts at 3DN. Legacy UI accepted only two symbols.
+291	3EA–3FZ	Panama	Keep	3EA–3FZ Panama (Republic of)
+292	3GA–3GZ	Chile	Keep	3GA–3GZ Chile
+293	3HA–3UZ	China	Keep	3HA–3UZ China (People’s Republic of)
+294	3VA–3VZ	Tunisia	Keep	3VA–3VZ Tunisia
+295	3WA–3WZ	Vietnam	Display label	3WA–3WZ Viet Nam (Socialist Republic of)	LCD: Viet Nam
+296	3XA–3XZ	Guinea	Keep	3XA–3XZ Guinea (Republic of)
+297	3YA–3YZ	Norway	Keep	3YA–3YZ Norway
+298	3ZA–3ZZ	Poland	Keep	3ZA–3ZZ Poland (Republic of)
+300	4AA–4CZ	Mexico	Keep	4AA–4CZ Mexico
+301	4DA–4IZ	Philippines	Keep	4DA–4IZ Philippines (Republic of the)
+302	4JA–4KZ	Azerbaijan	Keep	4JA–4KZ Azerbaijan (Republic of)
+303	4LA–4LZ	Georgia	Keep	4LA–4LZ Georgia
+304	4MA–4MZ	Venezuela	Keep	4MA–4MZ Venezuela (Bolivarian Republic of)
+305	4NA–4OZ	Serbia	Shrink and reassign	4NA–4NZ unassigned; 4OA–4OZ Montenegro	4NA–4NZ is unassigned; only 4OA–4OZ is allocated, to Montenegro.
+306	4PA–4SZ	Sri Lanka	Keep	4PA–4SZ Sri Lanka (Democratic Socialist Republic of)
+307	4TA–4TZ	Peru	Keep	4TA–4TZ Peru
+308	4UA–4UZ	UN (Geneva)	Organization label	4UA–4UZ United Nations	ITU assigns the series to the United Nations; the table does not specify Geneva.
+309	4VA–4VZ	Haiti	Keep	4VA–4VZ Haiti (Republic of)
+310	4XA–4ZZ	Israel	Split and reassign	4XA–4XZ Israel (State of); 4YA–4YZ International Civil Aviation Organization; 4ZA–4ZZ Israel (State of)	4XA–4XZ and 4ZA–4ZZ remain Israel; 4YA–4YZ is ICAO.
+312	5AA–5AZ	Libya	Keep	5AA–5AZ Libya (State of)
+313	5BA–5BZ	Cyprus	Keep	5BA–5BZ Cyprus (Republic of)
+314	5CA–5GZ	Morocco	Keep	5CA–5GZ Morocco (Kingdom of)
+315	5HA–5IZ	Tanzania	Keep	5HA–5IZ Tanzania (United Republic of)
+316	5JA–5KZ	Colombia	Keep	5JA–5KZ Colombia (Republic of)
+317	5LA–5MZ	Liberia	Keep	5LA–5MZ Liberia (Republic of)
+318	5NA–5OZ	Nigeria	Keep	5NA–5OZ Nigeria (Federal Republic of)
+319	5PA–5QZ	Denmark	Keep	5PA–5QZ Denmark
+320	5RA–5SZ	Madagascar	Keep	5RA–5SZ Madagascar (Republic of)
+321	5TA–5TZ	Mauritania	Keep	5TA–5TZ Mauritania (Islamic Republic of)
+322	5UA–5UZ	Niger	Keep	5UA–5UZ Niger (Republic of the)
+323	5VA–5VZ	Togo	Keep	5VA–5VZ Togolese Republic
+324	5WA–5WZ	Samoa	Keep	5WA–5WZ Samoa (Independent State of)
+325	5XA–5XZ	Uganda	Keep	5XA–5XZ Uganda (Republic of)
+326	5YA–5ZZ	Kenya	Keep	5YA–5ZZ Kenya (Republic of)
+328	6AA–6BZ	Egypt	Keep	6AA–6BZ Egypt (Arab Republic of)
+329	6CA–6CZ	Syria	Keep	6CA–6CZ Syrian Arab Republic
+330	6DA–6JZ	Mexico	Keep	6DA–6JZ Mexico
+331	6KA–6NZ	South Korea	Keep	6KA–6NZ Korea (Republic of)
+332	6OA–6OZ	Somalia	Keep	6OA–6OZ Somalia (Federal Republic of)
+333	6PA–6SZ	Pakistan	Keep	6PA–6SZ Pakistan (Islamic Republic of)
+334	6TA–6UZ	Sudan	Keep	6TA–6UZ Sudan (Republic of the)
+335	6VA–6WZ	Senegal	Keep	6VA–6WZ Senegal (Republic of)
+336	6XA–6XZ	Madagascar	Keep	6XA–6XZ Madagascar (Republic of)
+337	6YA–6YZ	Jamaica	Keep	6YA–6YZ Jamaica
+338	6ZA–6ZZ	Liberia	Keep	6ZA–6ZZ Liberia (Republic of)
+340	7AA–7IZ	Indonesia	Keep	7AA–7IZ Indonesia (Republic of)
+341	7JA–7NZ	Japan	Keep	7JA–7NZ Japan
+342	7OA–7OZ	Yemen	Keep	7OA–7OZ Yemen (Republic of)
+343	7PA–7PZ	Lesotho	Keep	7PA–7PZ Lesotho (Kingdom of)
+344	7QA–7QZ	Malawi	Keep	7QA–7QZ Malawi
+345	7RA–7RZ	Algeria	Keep	7RA–7RZ Algeria (People’s Democratic Republic of)
+346	7SA–7SZ	Sweden	Keep	7SA–7SZ Sweden
+347	7TA–7YZ	Algeria	Keep	7TA–7YZ Algeria (People’s Democratic Republic of)
+348	7ZA–7ZZ	Saudi Arabia	Keep	7ZA–7ZZ Saudi Arabia (Kingdom of)
+350	8AA–8IZ	Indonesia	Keep	8AA–8IZ Indonesia (Republic of)
+351	8JA–8NZ	Japan	Keep	8JA–8NZ Japan
+352	8OA–8OZ	Botswana	Keep	8OA–8OZ Botswana (Republic of)
+353	8PA–8PZ	Barbados	Keep	8PA–8PZ Barbados
+354	8QA–8QZ	Maldives	Keep	8QA–8QZ Maldives (Republic of)
+355	8RA–8RZ	Guyana	Keep	8RA–8RZ Guyana
+356	8SA–8SZ	Sweden	Keep	8SA–8SZ Sweden
+357	8TA–8YZ	India	Keep	8TA–8YZ India (Republic of)
+358	8ZA–8ZZ	Saudi Arabia	Keep	8ZA–8ZZ Saudi Arabia (Kingdom of)
+360	9AA–9AZ	Croatia	Keep	9AA–9AZ Croatia (Republic of)
+361	9BA–9DZ	Iran	Keep	9BA–9DZ Iran (Islamic Republic of)
+362	9EA–9EZ	Ethiopia	Range extended	9EA–9FZ Ethiopia (Federal Democratic Republic of) [here: 9EA–9EZ]	Ethiopia also has 9FA–9FZ, mislabeled Ghana by the legacy row below.
+363	9FA–9GZ	Ghana	Split and reassign	9EA–9FZ Ethiopia (Federal Democratic Republic of) [here: 9FA–9FZ]; 9GA–9GZ Ghana	9FA–9FZ is Ethiopia; 9GA–9GZ is Ghana.
+364	9HA–9HZ	Malta	Keep	9HA–9HZ Malta
+365	9IA–9JZ	Zambia	Keep	9IA–9JZ Zambia (Republic of)
+366	9KA–9KZ	Kuwait	Keep	9KA–9KZ Kuwait (State of)
+367	9LA–9LZ	Sierra Leone	Keep	9LA–9LZ Sierra Leone
+368	9MA–9MZ	Malaysia	Keep	9MA–9MZ Malaysia
+369	9NA–9NZ	Nepal	Keep	9NA–9NZ Nepal (Federal Democratic Republic of)
+370	9OA–9TZ	Congo (Dem)	Display label	9OA–9TZ Democratic Republic of the Congo	LCD: DR Congo
+371	9UA–9UZ	Burundi	Keep	9UA–9UZ Burundi (Republic of)
+372	9VA–9VZ	Singapore	Keep	9VA–9VZ Singapore (Republic of)
+373	9WA–9WZ	Malaysia	Keep	9WA–9WZ Malaysia
+374	9XA–9XZ	Rwanda	Keep	9XA–9XZ Rwanda (Republic of)
+375	9YA–9ZZ	Trinidad/Tobago	Display label	9YA–9ZZ Trinidad and Tobago	LCD: Trinidad and Tobago
+
+2. ITU allocations not covered by any original row (tab-separated)
+All newly covered three-character keys, including partial missing intervals.
+These do not include corrections to keys already present with wrong owners.
+
+Uncovered interval	Key count	ITU full interval	Official label
+2AA–2ZZ	676	2AA–2ZZ	United Kingdom of Great Britain and Northern Ireland
+4WA–4WZ	26	4WA–4WZ	Timor-Leste (Democratic Republic of)
+A8A–A8Z	26	A8A–A8Z	Liberia (Republic of)
+C4A–C4Z	26	C4A–C4Z	Cyprus (Republic of)
+C7A–C7Z	26	C7A–C7Z	World Meteorological Organization
+D5A–D5Z	26	D5A–D5Z	Liberia (Republic of)
+D7A–D9Z	78	D7A–D9Z	Korea (Republic of)
+E6A–E6Z	26	E6A–E6Z	New Zealand – Niue
+H2A–H2Z	26	H2A–H2Z	Cyprus (Republic of)
+H3A–H3Z	26	H3A–H3Z	Panama (Republic of)
+H4A–H4Z	26	H4A–H4Z	Solomon Islands
+H6A–H7Z	52	H6A–H7Z	Nicaragua
+H8A–H9Z	52	H8A–H9Z	Panama (Republic of)
+JZA–JZY	25	JZA–JZZ	Indonesia (Republic of)
+T4A–T4Z	26	T4A–T4Z	Cuba
+T6A–T6Z	26	T6A–T6Z	Afghanistan
+Y2A–Y9Z	208	Y2A–Y9Z	Germany (Federal Republic of)
+
+3. Original keys with no ITU assignment (tab-separated)
+
+Unassigned interval	Key count	Original C line	Original label
+1AA–1ZZ	676	285	Sov. Mil. Order
+4NA–4NZ	26	305	Serbia
+YZA–YZZ	26	269	Serbia

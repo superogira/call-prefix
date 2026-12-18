@@ -1,0 +1,110 @@
+ITU Appendix 42 allocation data — provenance, scope, and rights
+================================================================
+
+Source edition and verification
+-------------------------------
+International Telecommunication Union (ITU), Radio Regulations, 2024 edition,
+English, Volume 2 (Appendices), Appendix 42, printed pp. 791–797. The appendix
+heading is “APPENDIX 42 (REV.WRC-19)” in this edition. It incorporates WRC-23
+markers for the two Republic of Türkiye labels (TAA–TCZ, YMA–YMZ) and the
+footnote for E4A–E4Z (in response to Plenipotentiary Resolution 99 (Rev.
+Dubai, 2018)). WRC-23 took place 20 November–15 December 2023. Its Final
+Acts specify 1 January 2025 as the general effective date of the WRC-23
+regulatory provisions, with exceptions documented there. This is not a
+claim that older Appendix 42 ranges first took effect on that date.
+
+• 2024 edition catalogue: https://www.itu.int/pub/R-REG-RR-2024
+• Persistent publication link: https://handle.itu.int/11.1002/pub/8229633e-en
+• Official English PDF ZIP (choose Volume 2):
+  https://www.itu.int/dms_pub/itu-r/opb/reg/R-REG-RR-2024-ZPF-E.zip
+  Archive HTTP Last-Modified: 2024-08-28 11:34:38 UTC.
+  Member: 2400594-RR-Vol 2-E-A5.pdf; ISBN 978-92-61-38981-9.
+  PDF internal creation: 2024-08-21 08:44:17 UTC; modification:
+  2024-08-27 07:57:41 UTC. These are file timestamps, not asserted release dates.
+  Member SHA-256: 49e283a5c22e57b44b5e0220eee94df4a7d2055418662bf83c125475d98f3abf
+• WRC-23 Final Acts (2024 publication): https://www.itu.int/pub/R-ACT-WRC.16-2024
+• ITU-R online table landing page:
+  https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx
+• Official online GLAD table: https://www.itu.int/gladapp/Allocation/CallSigns
+• Official ITU Operational Bulletin index: https://www.itu.int/pub/T-SP-OB
+  Latest indexed issue at verification: No. 1354, 15 December 2026.
+  https://www.itu.int/pub/T-SP-OB.1354-2026
+
+Checked on 18 December 2026. No later edition or separately published
+Appendix 42 correction was identified on the publication pages. English
+Operational Bulletins Nos. 1283–1354 (1 January 2024–15 December 2026,
+72 issues) were searched for explicit Appendix 42 or international call sign
+series amendment references; none were found. Amateur notices, including the
+separate list annexed to No. 1350 (15 October 2026), are not Appendix 42 updates.
+GLAD supplies no visible last-revised date or Last-Modified header for the
+table; 18 December 2026 is the access and comparison date, not a GLAD revision date.
+
+Source reconciliation
+---------------------
+The 308 nonoverlapping treaty rows and the live GLAD table agreed on which
+24,648 three-symbol keys were covered. GLAD often subdivides a published
+range into many smaller rows with the same assignee. Besides punctuation,
+three intervals differed in how the recipient was written or grouped:
+
+  C2A–C2Z  Treaty: Nauru (Republic of). GLAD: Republic of Naoero.
+  E4A–E4Z  Treaty: Palestinian Authority (footnote described above).
+           GLAD: State of Palestine (with Resolution 99 reference).
+  PJA–PJZ  Treaty: a single Netherlands allocation for Curaçao, Sint Maarten
+           (Dutch part), and the Netherlands Caribbean. GLAD shows the same
+           interval under three entries (Curaçao, Sint Maarten (Dutch part),
+           and Bonaire/Sint Eustatius/Saba). The project keeps the single
+           treaty row and does not infer a more specific allocation.
+
+The printed treaty rows supply the full labels in this dataset; GLAD was used
+as the independent official cross-check, not as an overlay. C7A–C7Z (WMO),
+4UA–4UZ (UN), and 4YA–4YZ (ICAO) are identified as international organization
+series by the treaty. The table is not a DXCC/entity list, a station location
+directory, or evidence that an individual prefix or call has been issued.
+National subdivisions, operating permissions and station assignments are not
+encoded. Unlisted prefixes have no allocation here.
+
+Files and regeneration
+----------------------
+allocations.tsv is UTF-8, with LF line endings, no quoting, and four fields:
+  start, end, lcd_label, official_label (separated by tabs).
+Start and end are inclusive three-character endpoints with ASCII uppercase
+letters and, if present, a digit in one of the first two places. Rows sort by
+ASCII start key. No row crosses a first-character boundary or a letter/digit
+boundary in position two. Third-position endpoints are A–Z; the record is an
+international series, not a validation rule for complete call signs.
+lcd_label is editorial, uses printable ASCII, and shows one or two lines
+of at most 20 characters each split by at most one literal “|”. Full official
+labels keep the English treaty naming and punctuation; page wrapping, padding,
+asterisks/footnote markers, and WRC tags are not data fields. For details on
+what was fixed or added, see AUDIT.txt (every original source row is included).
+Generated TSV SHA-256: 7a1a4ba9944fe3e340a3584086f1f1d364e0505b488984544908917812d39ba4
+
+From the project root, download the English ZIP into a new empty scratch
+folder, then extract only the exact PDF member above into another empty
+scratch folder (for example with unzip -p and explicit input/output paths).
+Do not run commands from either downloaded or extracted data folder. To
+verify using a local PDF (requires Poppler pdftotext), then regenerate an
+audit against the original attachment (optional):
+
+  python3 -I scripts/refresh_itu.py '/path/to/2400594-RR-Vol 2-E-A5.pdf' --check
+  python3 -I scripts/audit_itu.py '/path/to/01-callsign_locator.c' --output data/AUDIT.txt
+
+Use --output instead of --check to regenerate the TSV. You can also pass a
+UTF-8 pdftotext -layout extraction instead of the PDF. Before adopting a
+new edition, check the official publication pages, live GLAD and bulletins;
+review interval, footnote and label changes rather than bypassing parser
+checks. The parser is intentionally fitted to this source edition.
+
+Attribution and rights
+----------------------
+Source: International Telecommunication Union, © ITU 2024, Radio
+Regulations, 2024 edition, Volume 2 (Appendices). The source publication
+reserves all rights and its catalogue offers the electronic PDFs for personal
+use. GLAD likewise displays an ITU all-rights-reserved notice. The project
+ships normalized allocation facts, assignee names, and editorial display
+labels, not the ITU site content, PDF, headings/layout, maps, or full prose.
+This is an unofficial aid; it is neither an ITU publication nor an endorsement.
+No project code license purports to grant rights to ITU publications or other
+third-party material. Consult the applicable terms and seek ITU permission if
+your use requires it; public access is not an open redistribution license.
+ITU terms: https://www.itu.int/en/about/Pages/terms-of-use.aspx

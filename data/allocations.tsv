@@ -1,0 +1,309 @@
+start	end	lcd_label	official_label
+2AA	2ZZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+3AA	3AZ	Monaco	Monaco (Principality of)
+3BA	3BZ	Mauritius	Mauritius (Republic of)
+3CA	3CZ	Equatorial Guinea	Equatorial Guinea (Republic of)
+3DA	3DM	Eswatini	Eswatini (Kingdom of)
+3DN	3DZ	Fiji	Fiji (Republic of)
+3EA	3FZ	Panama	Panama (Republic of)
+3GA	3GZ	Chile	Chile
+3HA	3UZ	China	China (People’s Republic of)
+3VA	3VZ	Tunisia	Tunisia
+3WA	3WZ	Viet Nam	Viet Nam (Socialist Republic of)
+3XA	3XZ	Guinea	Guinea (Republic of)
+3YA	3YZ	Norway	Norway
+3ZA	3ZZ	Poland	Poland (Republic of)
+4AA	4CZ	Mexico	Mexico
+4DA	4IZ	Philippines	Philippines (Republic of the)
+4JA	4KZ	Azerbaijan	Azerbaijan (Republic of)
+4LA	4LZ	Georgia	Georgia
+4MA	4MZ	Venezuela	Venezuela (Bolivarian Republic of)
+4OA	4OZ	Montenegro	Montenegro
+4PA	4SZ	Sri Lanka	Sri Lanka (Democratic Socialist Republic of)
+4TA	4TZ	Peru	Peru
+4UA	4UZ	United Nations	United Nations
+4VA	4VZ	Haiti	Haiti (Republic of)
+4WA	4WZ	Timor-Leste	Timor-Leste (Democratic Republic of)
+4XA	4XZ	Israel	Israel (State of)
+4YA	4YZ	ICAO	International Civil Aviation Organization
+4ZA	4ZZ	Israel	Israel (State of)
+5AA	5AZ	Libya	Libya (State of)
+5BA	5BZ	Cyprus	Cyprus (Republic of)
+5CA	5GZ	Morocco	Morocco (Kingdom of)
+5HA	5IZ	Tanzania	Tanzania (United Republic of)
+5JA	5KZ	Colombia	Colombia (Republic of)
+5LA	5MZ	Liberia	Liberia (Republic of)
+5NA	5OZ	Nigeria	Nigeria (Federal Republic of)
+5PA	5QZ	Denmark	Denmark
+5RA	5SZ	Madagascar	Madagascar (Republic of)
+5TA	5TZ	Mauritania	Mauritania (Islamic Republic of)
+5UA	5UZ	Niger	Niger (Republic of the)
+5VA	5VZ	Togo	Togolese Republic
+5WA	5WZ	Samoa	Samoa (Independent State of)
+5XA	5XZ	Uganda	Uganda (Republic of)
+5YA	5ZZ	Kenya	Kenya (Republic of)
+6AA	6BZ	Egypt	Egypt (Arab Republic of)
+6CA	6CZ	Syria	Syrian Arab Republic
+6DA	6JZ	Mexico	Mexico
+6KA	6NZ	South Korea	Korea (Republic of)
+6OA	6OZ	Somalia	Somalia (Federal Republic of)
+6PA	6SZ	Pakistan	Pakistan (Islamic Republic of)
+6TA	6UZ	Sudan	Sudan (Republic of the)
+6VA	6WZ	Senegal	Senegal (Republic of)
+6XA	6XZ	Madagascar	Madagascar (Republic of)
+6YA	6YZ	Jamaica	Jamaica
+6ZA	6ZZ	Liberia	Liberia (Republic of)
+7AA	7IZ	Indonesia	Indonesia (Republic of)
+7JA	7NZ	Japan	Japan
+7OA	7OZ	Yemen	Yemen (Republic of)
+7PA	7PZ	Lesotho	Lesotho (Kingdom of)
+7QA	7QZ	Malawi	Malawi
+7RA	7RZ	Algeria	Algeria (People’s Democratic Republic of)
+7SA	7SZ	Sweden	Sweden
+7TA	7YZ	Algeria	Algeria (People’s Democratic Republic of)
+7ZA	7ZZ	Saudi Arabia	Saudi Arabia (Kingdom of)
+8AA	8IZ	Indonesia	Indonesia (Republic of)
+8JA	8NZ	Japan	Japan
+8OA	8OZ	Botswana	Botswana (Republic of)
+8PA	8PZ	Barbados	Barbados
+8QA	8QZ	Maldives	Maldives (Republic of)
+8RA	8RZ	Guyana	Guyana
+8SA	8SZ	Sweden	Sweden
+8TA	8YZ	India	India (Republic of)
+8ZA	8ZZ	Saudi Arabia	Saudi Arabia (Kingdom of)
+9AA	9AZ	Croatia	Croatia (Republic of)
+9BA	9DZ	Iran	Iran (Islamic Republic of)
+9EA	9FZ	Ethiopia	Ethiopia (Federal Democratic Republic of)
+9GA	9GZ	Ghana	Ghana
+9HA	9HZ	Malta	Malta
+9IA	9JZ	Zambia	Zambia (Republic of)
+9KA	9KZ	Kuwait	Kuwait (State of)
+9LA	9LZ	Sierra Leone	Sierra Leone
+9MA	9MZ	Malaysia	Malaysia
+9NA	9NZ	Nepal	Nepal (Federal Democratic Republic of)
+9OA	9TZ	DR Congo	Democratic Republic of the Congo
+9UA	9UZ	Burundi	Burundi (Republic of)
+9VA	9VZ	Singapore	Singapore (Republic of)
+9WA	9WZ	Malaysia	Malaysia
+9XA	9XZ	Rwanda	Rwanda (Republic of)
+9YA	9ZZ	Trinidad and Tobago	Trinidad and Tobago
+A2A	A2Z	Botswana	Botswana (Republic of)
+A3A	A3Z	Tonga	Tonga (Kingdom of)
+A4A	A4Z	Oman	Oman (Sultanate of)
+A5A	A5Z	Bhutan	Bhutan (Kingdom of)
+A6A	A6Z	United Arab Emirates	United Arab Emirates
+A7A	A7Z	Qatar	Qatar (State of)
+A8A	A8Z	Liberia	Liberia (Republic of)
+A9A	A9Z	Bahrain	Bahrain (Kingdom of)
+AAA	ALZ	USA	United States of America
+AMA	AOZ	Spain	Spain
+APA	ASZ	Pakistan	Pakistan (Islamic Republic of)
+ATA	AWZ	India	India (Republic of)
+AXA	AXZ	Australia	Australia
+AYA	AZZ	Argentina	Argentine Republic
+BAA	BZZ	China	China (People’s Republic of)
+C2A	C2Z	Nauru	Nauru (Republic of)
+C3A	C3Z	Andorra	Andorra (Principality of)
+C4A	C4Z	Cyprus	Cyprus (Republic of)
+C5A	C5Z	Gambia	Gambia (Republic of the)
+C6A	C6Z	Bahamas	Bahamas (Commonwealth of the)
+C7A	C7Z	WMO	World Meteorological Organization
+C8A	C9Z	Mozambique	Mozambique (Republic of)
+CAA	CEZ	Chile	Chile
+CFA	CKZ	Canada	Canada
+CLA	CMZ	Cuba	Cuba
+CNA	CNZ	Morocco	Morocco (Kingdom of)
+COA	COZ	Cuba	Cuba
+CPA	CPZ	Bolivia	Bolivia (Plurinational State of)
+CQA	CUZ	Portugal	Portugal
+CVA	CXZ	Uruguay	Uruguay (Eastern Republic of)
+CYA	CZZ	Canada	Canada
+D2A	D3Z	Angola	Angola (Republic of)
+D4A	D4Z	Cabo Verde	Cabo Verde (Republic of)
+D5A	D5Z	Liberia	Liberia (Republic of)
+D6A	D6Z	Comoros	Comoros (Union of the)
+D7A	D9Z	South Korea	Korea (Republic of)
+DAA	DRZ	Germany	Germany (Federal Republic of)
+DSA	DTZ	South Korea	Korea (Republic of)
+DUA	DZZ	Philippines	Philippines (Republic of the)
+E2A	E2Z	Thailand	Thailand
+E3A	E3Z	Eritrea	Eritrea
+E4A	E4Z	Palestine	Palestinian Authority
+E5A	E5Z	Cook Islands	New Zealand – Cook Islands
+E6A	E6Z	Niue	New Zealand – Niue
+E7A	E7Z	Bosnia and|Herzegovina	Bosnia and Herzegovina
+EAA	EHZ	Spain	Spain
+EIA	EJZ	Ireland	Ireland
+EKA	EKZ	Armenia	Armenia (Republic of)
+ELA	ELZ	Liberia	Liberia (Republic of)
+EMA	EOZ	Ukraine	Ukraine
+EPA	EQZ	Iran	Iran (Islamic Republic of)
+ERA	ERZ	Moldova	Moldova (Republic of)
+ESA	ESZ	Estonia	Estonia (Republic of)
+ETA	ETZ	Ethiopia	Ethiopia (Federal Democratic Republic of)
+EUA	EWZ	Belarus	Belarus (Republic of)
+EXA	EXZ	Kyrgyz Republic	Kyrgyz Republic
+EYA	EYZ	Tajikistan	Tajikistan (Republic of)
+EZA	EZZ	Turkmenistan	Turkmenistan
+FAA	FZZ	France	France
+GAA	GZZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+H2A	H2Z	Cyprus	Cyprus (Republic of)
+H3A	H3Z	Panama	Panama (Republic of)
+H4A	H4Z	Solomon Islands	Solomon Islands
+H6A	H7Z	Nicaragua	Nicaragua
+H8A	H9Z	Panama	Panama (Republic of)
+HAA	HAZ	Hungary	Hungary
+HBA	HBZ	Switzerland	Switzerland (Confederation of)
+HCA	HDZ	Ecuador	Ecuador
+HEA	HEZ	Switzerland	Switzerland (Confederation of)
+HFA	HFZ	Poland	Poland (Republic of)
+HGA	HGZ	Hungary	Hungary
+HHA	HHZ	Haiti	Haiti (Republic of)
+HIA	HIZ	Dominican Republic	Dominican Republic
+HJA	HKZ	Colombia	Colombia (Republic of)
+HLA	HLZ	South Korea	Korea (Republic of)
+HMA	HMZ	North Korea	Democratic People’s Republic of Korea
+HNA	HNZ	Iraq	Iraq (Republic of)
+HOA	HPZ	Panama	Panama (Republic of)
+HQA	HRZ	Honduras	Honduras (Republic of)
+HSA	HSZ	Thailand	Thailand
+HTA	HTZ	Nicaragua	Nicaragua
+HUA	HUZ	El Salvador	El Salvador (Republic of)
+HVA	HVZ	Vatican City State	Vatican City State
+HWA	HYZ	France	France
+HZA	HZZ	Saudi Arabia	Saudi Arabia (Kingdom of)
+IAA	IZZ	Italy	Italy
+J2A	J2Z	Djibouti	Djibouti (Republic of)
+J3A	J3Z	Grenada	Grenada
+J4A	J4Z	Greece	Greece
+J5A	J5Z	Guinea-Bissau	Guinea-Bissau (Republic of)
+J6A	J6Z	Saint Lucia	Saint Lucia
+J7A	J7Z	Dominica	Dominica (Commonwealth of)
+J8A	J8Z	St Vincent and the|Grenadines	Saint Vincent and the Grenadines
+JAA	JSZ	Japan	Japan
+JTA	JVZ	Mongolia	Mongolia
+JWA	JXZ	Norway	Norway
+JYA	JYZ	Jordan	Jordan (Hashemite Kingdom of)
+JZA	JZZ	Indonesia	Indonesia (Republic of)
+KAA	KZZ	USA	United States of America
+L2A	L9Z	Argentina	Argentine Republic
+LAA	LNZ	Norway	Norway
+LOA	LWZ	Argentina	Argentine Republic
+LXA	LXZ	Luxembourg	Luxembourg
+LYA	LYZ	Lithuania	Lithuania (Republic of)
+LZA	LZZ	Bulgaria	Bulgaria (Republic of)
+MAA	MZZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+NAA	NZZ	USA	United States of America
+OAA	OCZ	Peru	Peru
+ODA	ODZ	Lebanon	Lebanon
+OEA	OEZ	Austria	Austria
+OFA	OJZ	Finland	Finland
+OKA	OLZ	Czech Republic	Czech Republic
+OMA	OMZ	Slovak Republic	Slovak Republic
+ONA	OTZ	Belgium	Belgium
+OUA	OZZ	Denmark	Denmark
+P2A	P2Z	Papua New Guinea	Papua New Guinea
+P3A	P3Z	Cyprus	Cyprus (Republic of)
+P4A	P4Z	Aruba	Netherlands (Kingdom of the) – Aruba
+P5A	P9Z	North Korea	Democratic People’s Republic of Korea
+PAA	PIZ	Netherlands	Netherlands (Kingdom of the)
+PJA	PJZ	Dutch Caribbean	Netherlands (Kingdom of the) – Curaçao, Sint Maarten (Dutch part), and the Netherlands Caribbean
+PKA	POZ	Indonesia	Indonesia (Republic of)
+PPA	PYZ	Brazil	Brazil (Federative Republic of)
+PZA	PZZ	Suriname	Suriname (Republic of)
+RAA	RZZ	Russian Federation	Russian Federation
+S2A	S3Z	Bangladesh	Bangladesh (People’s Republic of)
+S5A	S5Z	Slovenia	Slovenia (Republic of)
+S6A	S6Z	Singapore	Singapore (Republic of)
+S7A	S7Z	Seychelles	Seychelles (Republic of)
+S8A	S8Z	South Africa	South Africa (Republic of)
+S9A	S9Z	Sao Tome and|Principe	Sao Tome and Principe (Democratic Republic of)
+SAA	SMZ	Sweden	Sweden
+SNA	SRZ	Poland	Poland (Republic of)
+SSA	SSM	Egypt	Egypt (Arab Republic of)
+SSN	STZ	Sudan	Sudan (Republic of the)
+SUA	SUZ	Egypt	Egypt (Arab Republic of)
+SVA	SZZ	Greece	Greece
+T2A	T2Z	Tuvalu	Tuvalu
+T3A	T3Z	Kiribati	Kiribati (Republic of)
+T4A	T4Z	Cuba	Cuba
+T5A	T5Z	Somalia	Somalia (Federal Republic of)
+T6A	T6Z	Afghanistan	Afghanistan
+T7A	T7Z	San Marino	San Marino (Republic of)
+T8A	T8Z	Palau	Palau (Republic of)
+TAA	TCZ	Turkiye	Republic of Türkiye
+TDA	TDZ	Guatemala	Guatemala (Republic of)
+TEA	TEZ	Costa Rica	Costa Rica
+TFA	TFZ	Iceland	Iceland
+TGA	TGZ	Guatemala	Guatemala (Republic of)
+THA	THZ	France	France
+TIA	TIZ	Costa Rica	Costa Rica
+TJA	TJZ	Cameroon	Cameroon (Republic of)
+TKA	TKZ	France	France
+TLA	TLZ	Central African|Republic	Central African Republic
+TMA	TMZ	France	France
+TNA	TNZ	Republic of Congo	Congo (Republic of the)
+TOA	TQZ	France	France
+TRA	TRZ	Gabon	Gabonese Republic
+TSA	TSZ	Tunisia	Tunisia
+TTA	TTZ	Chad	Chad (Republic of)
+TUA	TUZ	Cote d'Ivoire	Côte d'Ivoire (Republic of)
+TVA	TXZ	France	France
+TYA	TYZ	Benin	Benin (Republic of)
+TZA	TZZ	Mali	Mali (Republic of)
+UAA	UIZ	Russian Federation	Russian Federation
+UJA	UMZ	Uzbekistan	Uzbekistan (Republic of)
+UNA	UQZ	Kazakhstan	Kazakhstan (Republic of)
+URA	UZZ	Ukraine	Ukraine
+V2A	V2Z	Antigua and Barbuda	Antigua and Barbuda
+V3A	V3Z	Belize	Belize
+V4A	V4Z	St Kitts and Nevis	Saint Kitts and Nevis (Federation of)
+V5A	V5Z	Namibia	Namibia (Republic of)
+V6A	V6Z	Micronesia	Micronesia (Federated States of)
+V7A	V7Z	Marshall Islands	Marshall Islands (Republic of the)
+V8A	V8Z	Brunei Darussalam	Brunei Darussalam
+VAA	VGZ	Canada	Canada
+VHA	VNZ	Australia	Australia
+VOA	VOZ	Canada	Canada
+VPA	VQZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+VRA	VRZ	Hong Kong (China)	China (People’s Republic of) – Hong Kong
+VSA	VSZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+VTA	VWZ	India	India (Republic of)
+VXA	VYZ	Canada	Canada
+VZA	VZZ	Australia	Australia
+WAA	WZZ	USA	United States of America
+XAA	XIZ	Mexico	Mexico
+XJA	XOZ	Canada	Canada
+XPA	XPZ	Denmark	Denmark
+XQA	XRZ	Chile	Chile
+XSA	XSZ	China	China (People’s Republic of)
+XTA	XTZ	Burkina Faso	Burkina Faso
+XUA	XUZ	Cambodia	Cambodia (Kingdom of)
+XVA	XVZ	Viet Nam	Viet Nam (Socialist Republic of)
+XWA	XWZ	Laos	Lao People’s Democratic Republic
+XXA	XXZ	Macao (China)	China (People’s Republic of) – Macao
+XYA	XZZ	Myanmar	Myanmar (Union of)
+Y2A	Y9Z	Germany	Germany (Federal Republic of)
+YAA	YAZ	Afghanistan	Afghanistan
+YBA	YHZ	Indonesia	Indonesia (Republic of)
+YIA	YIZ	Iraq	Iraq (Republic of)
+YJA	YJZ	Vanuatu	Vanuatu (Republic of)
+YKA	YKZ	Syria	Syrian Arab Republic
+YLA	YLZ	Latvia	Latvia (Republic of)
+YMA	YMZ	Turkiye	Republic of Türkiye
+YNA	YNZ	Nicaragua	Nicaragua
+YOA	YRZ	Romania	Romania
+YSA	YSZ	El Salvador	El Salvador (Republic of)
+YTA	YUZ	Serbia	Serbia (Republic of)
+YVA	YYZ	Venezuela	Venezuela (Bolivarian Republic of)
+Z2A	Z2Z	Zimbabwe	Zimbabwe (Republic of)
+Z3A	Z3Z	North Macedonia	North Macedonia (Republic of)
+Z8A	Z8Z	South Sudan	South Sudan (Republic of)
+ZAA	ZAZ	Albania	Albania (Republic of)
+ZBA	ZJZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+ZKA	ZMZ	New Zealand	New Zealand
+ZNA	ZOZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+ZPA	ZPZ	Paraguay	Paraguay (Republic of)
+ZQA	ZQZ	United Kingdom	United Kingdom of Great Britain and Northern Ireland
+ZRA	ZUZ	South Africa	South Africa (Republic of)
+ZVA	ZZZ	Brazil	Brazil (Federative Republic of)
